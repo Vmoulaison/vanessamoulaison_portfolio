@@ -1,0 +1,435 @@
+:root {
+    --darkgreen: #262c00;
+    --lightgreen: #88956b;
+    --yellow: #d9a450;
+    --offwhite: #eeeeee;
+    --pink: #e7b9b2;
+    --headerfont: 'Martel', serif;
+    --bodyfont: 'Fira Sans Condensed', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--offwhite);
+    width: 100%;
+    min-height: 100vh;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header, footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: var(--lightgreen);
+    /* position: sticky; */
+}
+
+footer {
+    padding: 30px !important;
+    bottom: 0;
+    font-family: var(--headerfont) !important;
+    font-size: 1rem;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    margin-left: 25px;
+    margin-right: 25px;
+
+    width: calc(100% - 50px);
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+
+Main Section {
+    width: 100%;
+}
+
+main p {
+    font-family: var(--bodyfont);
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* HEADER */
+h1 { 
+    font-family: var(--headerfont);
+    color: var(--darkgreen);
+    font-size: 3rem !important;
+    font-weight: 700;
+    width: calc(100% - 40px);
+    padding-top: 30px !important;
+    margin: 0 auto;
+    text-align: center;
+}
+
+nav {
+    font-family: var(--headerfont);
+    font-size: 2rem;
+    font-weight: 400;
+    /* 100% gives me the full width of the header, thus centering the text */
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    padding: 20px;
+    margin: 0;
+
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--darkgreen);
+    font-family: var(--headerfont);
+    font-weight: 400;
+}
+
+nav ul li a:hover {
+    color: var(--pink);
+}
+
+nav ul li a:active {
+    color: var(--pink);
+    text-decoration: underline;
+}
+
+nav ul li a:current-page {
+    color: var(--pink);
+    text-decoration: solid;
+}
+
+#hero-section {
+    background-image: url("../Images/hero-image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: calc(100vh - 100px);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+#hero-section .hero-content {
+    display: flex;
+    flex-direction: column;
+    transform: translateY(-150px);
+    text-align: center;
+    color: var(--offwhite);
+}
+
+
+
+main h2 {
+    font-family: var(--bodyfont);
+    font-size: 2.5rem;
+    font-weight: 400;
+    padding-top: 50px;
+}
+
+#hero-section p {
+    font-family: var(--bodyfont);
+    font-weight: 300;
+    font-size: medium;
+}
+
+main h3 {
+    font-family: var(--bodyfont);
+    font-size: 2rem;
+    font-weight: 300;
+    font-style: italic;
+    padding-top: 30px;
+    padding-bottom: 10px;
+}
+
+main h4 {
+    font-family: var(--bodyfont);
+    font-size: 1rem;
+    font-weight: 200;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    text-decoration: underline;
+} 
+
+#portfolio-pieces .project1 img {
+    width: 50%;
+    height: auto;
+    padding-top: 30px;
+}
+
+.project1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+}
+
+#portfolio-pieces .project2 img {
+    width: 400px;
+    height: auto;
+    object-fit: contain;
+    padding-top: 1px;
+}
+
+.project2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+}
+
+#portfolio-pieces .project3 img {
+    width: 300px;
+    height: auto;
+    padding-top: 30px;
+}
+
+.project3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+}
+
+#portfolio-pieces .project4 img {
+    width: 400px;
+    height: auto;
+    padding-top: 30px;
+}
+
+.project4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+}
+
+#portfolio-pieces .button {
+    display: block;
+    margin: 50px auto;
+
+    background-color: var(--lightgreen);
+    color: var(--darkgreen);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-family: var(--bodyfont);
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#portfolio-pieces .button:hover {
+    background-color: var(--pink);
+    transition: background-color 0.3s ease;
+}
+
+#portfolio-pieces .button::after {
+    content: "   →";
+    margin-left: 6px;
+    color: var(--darkgreen);
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+#portfolio-pieces .button:hover::after {
+    transform: translateX(5px)
+}
+
+#contact .contact-info .email a:active {
+    color: var(--lightgreen);
+    text-decoration: underline;
+}
+
+main #about-me {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    background-color: var(--yellow);
+    border-radius: 20px;
+
+    padding-left: 80px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    gap: 60px;
+}
+
+/* LEFT COLUMN */
+main #about-me .about-text {
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    justify-content: left;
+    gap: 15px;
+}
+
+/* RIGHT COLUMN */
+#about-me .profile-image {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* PROFILE PHOTO */
+#about-me .profile-image img {
+    width: 100%;
+    max-width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#contact {
+     background-color: var(--pink);
+     border-radius: 20px;
+     padding: 50px;
+}
+
+.contact-info {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 30px;
+      padding-top: 5px;
+      justify-content: left;
+      gap: 100px;
+}
+
+#contact .contact-info .email a {
+    font-family: var(--bodyfont);
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5;
+    text-decoration: none;
+    color: black;
+}
+
+#contact .contact-info .email a:hover {
+    color: var(--lightgreen);
+    transition: all 0.3s ease;
+    text-decoration: underline;
+}
+
+#contact .contact-info .email a:active {
+    color: var(--lightgreen);
+    text-decoration: underline;
+}
+
+/* #contact .contact-info .email a:visited {
+    color: var(--lightgreen);
+    text-decoration: solid;
+} */
+
+#contact .contact-info .socialmedia a {
+    font-family: var(--bodyfont);
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5;
+    text-decoration: none;
+    color: black;
+}
+
+#contact .contact-info .socialmedia a:hover {
+    color: var(--lightgreen);
+    transition: all 0.3s ease;
+    text-decoration: underline;
+}
+
+#contact .contact-info .socialmedia a:active {
+    color: var(--lightgreen);
+    text-decoration: underline;
+}
+
+/* #contact .contact-info .socialmedia a:visited {
+    color: var(--lightgreen);
+    text-decoration: solid;
+} */
+
+#contact .contact-info .linkedin a {
+    font-family: var(--bodyfont);
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5;
+    text-decoration: none;
+    color: black;
+}
+
+#contact .contact-info .linkedin a:hover {
+    color: var(--lightgreen);
+    transition: all 0.3s ease;
+    text-decoration: underline;
+}
+
+#contact .contact-info .linkedin a:active {
+    color: var(--lightgreen);
+    text-decoration: underline;
+}
+
+/* #contact .contact-info .linkedin a:visited {
+    color: var(--lightgreen);
+    text-decoration: solid;
+} */
+
+@media screen and (max-width: 768px) {
+    #hero-section {
+        min-height: 450px;
+    }
+
+    #hero-section .hero-content h2 {
+        font-size: 2.5rem;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+}
+
+
+@media screen and (max-width: 480px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #hero-section {
+        min-height: 400px;
+    }
+}
+
+
+
